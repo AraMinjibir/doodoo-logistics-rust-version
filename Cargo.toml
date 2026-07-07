@@ -17,7 +17,7 @@ rust_decimal = { version = "1.42.0", features = ["serde-float", "db-postgres"] }
 chrono = { version = "0.4.45", features = ["serde"] }
 
 # 3. Backend Persistent Layer
-sqlx = { version = "0.7.4", features = ["postgres", "runtime-tokio", "macros", "uuid", "chrono", "json", "rust_decimal"] }
+sqlx = { version = "0.7.4", features = ["postgres", "runtime-tokio-rustls","macros", "uuid", "chrono", "json", "rust_decimal"] }
 
 # 4. Core System Utilities
 tokio = { version = "1.52.3", features = ["macros", "rt-multi-thread"] }
